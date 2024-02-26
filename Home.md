@@ -1,0 +1,1 @@
+This is about the react fundamentals, learning form the namaste react project, for now 4 episodes are completed. Need go for a long process, besides react, I have started learning redux as well, Just 26/2 has started, need to finish in time
